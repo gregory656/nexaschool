@@ -1,0 +1,31 @@
+
+> nexaschool@1.0.0 android
+> expo start --android
+
+env: load .env
+env: export EXPO_PUBLIC_SUPABASE_URL EXPO_PUBLIC_SUPABASE_ANON_KEY
+Starting project at C:\Users\Administrator\nexaschool
+React Compiler enabled
+Starting Metro Bundler
+› Opening exp://10.137.117.91:8081 on MobiGo2P
+- Fetching Expo Go
+- Installing Expo Go on MobiGo2P
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Android node_modules\expo-router\entry.js ▓▓░░░░░░░░░░░░░░ 16.0% ( 19/145)
+Android node_modules\expo-router\entry.js ▓▓░░░░░░░░░░░░░░ 16.0% ( 48/257)
+Android node_modules\expo-router\entry.js ▓▓░░░░░░░░░░░░░░ 16.0% (119/388)
+Android node_modules\expo-router\entry.js ▓▓░░░░░░░░░░░░░░ 16.0% (169/433)
+Android node_modules\expo-router\entry.js ▓▓▓▓░░░░░░░░░░░░ 27.6% (252/480)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓░░░░░░░░░░░ 35.0% (360/624)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓░░░░░░░░░░░ 36.7% (411/682)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓░░░░░░░░░░ 38.9% (458/734)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 49.1% (653/934)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.4% (714/977)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 54.8% ( 752/1267)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 54.8% ( 938/1427)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 54.8% ( 971/1437)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 54.8% ( 972/1437)
+Android node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 81.8% (1435/1587)
+Android Bundled 58055ms node_modules\expo-router\entry.js (1941 modules)
